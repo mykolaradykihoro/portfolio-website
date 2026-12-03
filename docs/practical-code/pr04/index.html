@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Микола Радик — портфоліо</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#home">MR.</a>
+      <nav aria-label="Основна навігація">
+        <a href="#about">Про мене</a><a href="#skills">Навички</a><a href="#projects">Проєкти</a><a href="#contact">Контакти</a>
+      </nav>
+    </header>
+    <main id="home">
+      <section aria-labelledby="intro-title"><h1 id="intro-title">Привіт, я Микола</h1><p>Навчальне портфоліо веброзробника.</p></section>
+      <section id="about" aria-labelledby="about-title"><h2 id="about-title">Про мене</h2><article><h3>Навчання через практику</h3><p>Портфоліо об’єднує результати практичних робіт.</p></article></section>
+      <section id="skills" aria-labelledby="skills-title"><h2 id="skills-title">Навички</h2><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></section>
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Проєкти</h2>
+        <article><img src="assets/project-web.svg" alt="Ілюстрація вебсторінки портфоліо" width="640" height="360" /><h3>Портфоліо-лендинг</h3><p>Семантична структура вебсторінки.</p></article>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Контакти</h2>
+        <form action="#" method="post">
+          <div><label for="name">Ім’я</label><input id="name" name="name" type="text" required /></div>
+          <div><label for="email">Електронна пошта</label><input id="email" name="email" type="email" required /></div>
+          <div><label for="message">Повідомлення</label><textarea id="message" name="message" rows="4" required></textarea></div>
+          <button type="submit">Надіслати</button>
+        </form>
+      </section>
+    </main>
+    <footer><p>© 2026 Микола Радик</p></footer>
+  </body>
+</html>

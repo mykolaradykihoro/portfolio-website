@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #F6F7FB; color: #182033; font-family: "DM Sans", Arial, sans-serif; }
+.app-shell { max-width: 1100px; margin: auto; padding: 24px; }
+.site-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid #E5E7EB; }
+.brand { color: #4F46E5; font-size: 24px; font-weight: 700; text-decoration: none; }
+.site-header nav a { color: #697386; text-decoration: none; }
+.hero { padding: 60px 0 30px; }
+.hero p { color: #4F46E5; font-size: 12px; font-weight: 700; }
+.hero h1 { font-size: 44px; }
+.cards-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.project-card { padding: 22px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 16px; }
+.category-tag { color: #4F46E5; font-size: 12px; font-weight: 700; }
+.project-card p { color: #697386; line-height: 1.6; }
+.site-footer { margin-top: 54px; padding: 22px 0; border-top: 1px solid #E5E7EB; color: #697386; }
+@media (max-width: 760px) { .cards-grid { grid-template-columns: 1fr; } }

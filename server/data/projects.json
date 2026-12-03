@@ -1,0 +1,5 @@
+[
+  {"id":1,"title":"Портфоліо-лендинг","category":"web","categoryLabel":"Веб","tags":["HTML","CSS"],"description":"Семантична сторінка з адаптивною сіткою та перемиканням теми.","image":"assets/project-web.svg","alt":"Абстрактна ілюстрація вебсторінки"},
+  {"id":2,"title":"Дизайн-система","category":"design","categoryLabel":"Дизайн","tags":["Figma","UI"],"description":"Wireframe, компоненти, типографіка та кольорові токени.","image":"assets/project-design.svg","alt":"Абстрактна ілюстрація дизайн-системи"},
+  {"id":3,"title":"Інтерактивні картки","category":"app","categoryLabel":"Застосунок","tags":["React","API"],"description":"Компонентний інтерфейс із фільтрами, лічильниками та запитами.","image":"assets/project-react.svg","alt":"Абстрактна ілюстрація карток інтерфейсу"}
+]
