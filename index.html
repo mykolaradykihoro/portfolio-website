@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="description" content="Навчальне портфоліо Миколи Радика: вебпроєкти, навички, HTML, CSS, JavaScript та React." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Микола Радик — портфоліо веброзробника" />
+    <meta property="og:description" content="Навчальне портфоліо та добірка практичних вебпроєктів." />
+    <meta property="og:image" content="assets/og-preview.svg" />
+    <title>Микола Радик — портфоліо веброзробника</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="На головну сторінку">MR<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Відкрити меню">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Основна навігація">
+          <a href="#about">Про мене</a>
+          <a href="#skills">Навички</a>
+          <a href="#projects">Проєкти</a>
+          <a href="#contact">Контакти</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Увімкнути темну тему" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Тема</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> ПОРТФОЛІО · WEB DEVELOPMENT</p>
+            <h1 id="hero-title">Привіт, я Микола. <span>Створюю вебінтерфейси.</span></h1>
+            <p class="hero-description">Навчальний простір, у якому зібрано практичні роботи з HTML, CSS, JavaScript та сучасних frontend-інструментів.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">Переглянути роботи <span aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="#contact">Зв’язатися</a>
+            </div>
+            <div class="hero-meta">
+              <span class="status-dot"></span>
+              <span>Відкритий до навчальних проєктів</span>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Декоративна ілюстрація робочого середовища" role="img">
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-card art-card-main">
+              <div class="art-window-bar"><i></i><i></i><i></i><span>portfolio.js</span></div>
+              <div class="code-lines"><b>const</b> developer = {<br /><span>name: </span><em>"Mykola"</em>,<br /><span>focus: </span><em>"Web development"</em>,<br /><span>learning: </span>[<em>"HTML"</em>, <em>"CSS"</em>, <em>"JS"</em>]<br />};</div>
+            </div>
+            <div class="art-chip chip-one">HTML5</div>
+            <div class="art-chip chip-two">CSS3</div>
+            <div class="art-chip chip-three">JS</div>
+            <div class="art-sparkle sparkle-one">✳</div>
+            <div class="art-sparkle sparkle-two">✦</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="container narrow-container">
+          <p class="eyebrow">01 / ПРО МЕНЕ</p>
+          <h2 id="about-title">Навчання через <span>практику</span></h2>
+          <p class="section-lead">Це портфоліо об’єднує результати навчання з вебтехнологій та вебдизайну. Проєкт розвивається поступово: від семантичної розмітки й адаптивного CSS до інтерактивних застосунків та роботи з API.</p>
+          <div class="about-facts">
+            <article class="fact-card"><span class="fact-number">01</span><h3>Структура</h3><p>Семантичний HTML та доступна навігація.</p></article>
+            <article class="fact-card"><span class="fact-number">02</span><h3>Візуальна система</h3><p>Послідовні кольори, типографіка та компонування.</p></article>
+            <article class="fact-card"><span class="fact-number">03</span><h3>Інтерактивність</h3><p>JavaScript, React та обмін даними з API.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <p class="eyebrow">02 / SKILLS</p>
+          <h2 id="skills-title">Технології та <span>інструменти</span></h2>
+          <p class="section-lead">Інструменти, що використовуються під час виконання практичних завдань.</p>
+          <div class="skills-grid">
+            <article class="skill-card"><span class="skill-mark mark-html">5</span><div><h3>HTML5</h3><p>Семантична структура та форми</p></div></article>
+            <article class="skill-card"><span class="skill-mark mark-css">{ }</span><div><h3>CSS3</h3><p>Flexbox, Grid та адаптивність</p></div></article>
+            <article class="skill-card"><span class="skill-mark mark-js">JS</span><div><h3>JavaScript</h3><p>DOM, події та Fetch API</p></div></article>
+            <article class="skill-card"><span class="skill-mark mark-react">⚛</span><div><h3>React</h3><p>Компоненти, props та useState</p></div></article>
+            <article class="skill-card"><span class="skill-mark mark-node">N</span><div><h3>Node.js</h3><p>Express та REST API</p></div></article>
+            <article class="skill-card"><span class="skill-mark mark-figma">◈</span><div><h3>Figma</h3><p>Wireframe та дизайн-система</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading-row">
+            <div><p class="eyebrow">03 / SELECTED WORK</p><h2 id="projects-title">Навчальні <span>проєкти</span></h2></div>
+            <p class="heading-side-note">Добірка робіт, створених під час вивчення вебтехнологій.</p>
+          </div>
+          <div class="filter-row" role="group" aria-label="Фільтр проєктів">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Усі</button>
+            <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Веб</button>
+            <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Дизайн</button>
+            <button class="filter-button" type="button" data-filter="app" aria-pressed="false">Застосунки</button>
+          </div>
+          <div class="projects-grid" id="projects-grid" aria-live="polite">
+            <article class="project-card" data-category="web"><img src="assets/project-web.svg" alt="Абстрактна ілюстрація вебсторінки" width="640" height="360" /><div class="project-card-content"><div class="project-tags"><span>HTML</span><span>CSS</span></div><h3>Портфоліо-лендинг</h3><p>Семантична сторінка з адаптивною сіткою та перемиканням теми.</p><div class="project-card-footer"><span>01 / Веб</span><button class="like-button" type="button" aria-label="Вподобати Портфоліо-лендинг" aria-pressed="false">♡ <span>0</span></button></div></div></article>
+            <article class="project-card" data-category="design"><img src="assets/project-design.svg" alt="Абстрактна ілюстрація дизайн-системи" width="640" height="360" loading="lazy" /><div class="project-card-content"><div class="project-tags"><span>Figma</span><span>UI</span></div><h3>Дизайн-система</h3><p>Wireframe, компоненти, типографіка та кольорові токени.</p><div class="project-card-footer"><span>02 / Дизайн</span><button class="like-button" type="button" aria-label="Вподобати Дизайн-систему" aria-pressed="false">♡ <span>0</span></button></div></div></article>
+            <article class="project-card" data-category="app"><img src="assets/project-react.svg" alt="Абстрактна ілюстрація карток інтерфейсу" width="640" height="360" loading="lazy" /><div class="project-card-content"><div class="project-tags"><span>React</span><span>API</span></div><h3>Інтерактивні картки</h3><p>Компонентний інтерфейс із фільтрами, лічильниками та запитами.</p><div class="project-card-footer"><span>03 / Застосунок</span><button class="like-button" type="button" aria-label="Вподобати Інтерактивні картки" aria-pressed="false">♡ <span>0</span></button></div></div></article>
+          </div>
+          <p class="api-status" id="api-status" role="status">Показано локальну добірку проєктів.</p>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-copy"><p class="eyebrow">04 / CONTACT</p><h2 id="contact-title">Є ідея для <span>співпраці?</span></h2><p class="section-lead">Залиште повідомлення через форму. Поля перевіряються перед надсиланням, а результат відображається на сторінці.</p><aside class="contact-note" aria-label="Додаткова інформація"><span class="contact-note-icon">✦</span><span>Навчальний проєкт із можливістю подальшого розвитку.</span></aside></div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field"><label for="name">Ім’я</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Ваше ім’я" required minlength="2" /></div>
+            <div class="form-field"><label for="email">Електронна пошта</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required /></div>
+            <div class="form-field"><label for="message">Повідомлення</label><textarea id="message" name="message" rows="4" placeholder="Ваше повідомлення" required minlength="8"></textarea></div>
+            <button class="button button-primary submit-button" id="submit-button" type="submit">Надіслати повідомлення <span aria-hidden="true">↗</span></button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"><a class="brand" href="#home">MR<span>.</span></a><p>© <span id="current-year">2026</span> Навчальне портфоліо Миколи Радика</p><a href="#home" class="back-to-top">На початок ↑</a></div>
+    </footer>
+  </body>
+</html>
